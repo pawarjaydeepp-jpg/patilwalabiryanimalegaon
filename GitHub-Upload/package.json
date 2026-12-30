@@ -1,0 +1,24 @@
+{
+  "name": "patilwalabiryanimalegaon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Patil Biryani Wala — Luxury restaurant demonstration website for Malegaon, Nashik (zero-build React 18 production bundle ready for GitHub Pages).",
+  "homepage": "./",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs');const req=['index.html','assets/logo-official.png','assets/owner-prem-patil.jpg','src/vendor/react.production.min.js','src/vendor/react-dom.production.min.js','src/vendor/lucide.min.js','src/styles/tokens.css','src/styles/main.css','src/data/brand.js','src/App.js'];const miss=req.filter(f=>!fs.existsSync(f));if(miss.length){console.error('Missing required files:',miss);process.exit(1);}console.log('Verified pre-bundled React 18 production site for GitHub Pages (no compilation required).');\"",
+    "check": "node -e \"const fs=require('fs');const req=['index.html','assets/logo-official.png','assets/owner-prem-patil.jpg','src/vendor/react.production.min.js','src/vendor/react-dom.production.min.js','src/vendor/lucide.min.js'];const miss=req.filter(f=>!fs.existsSync(f));if(miss.length){console.error('Missing:',miss);process.exit(1);}console.log('All core production assets present.');\""
+  },
+  "dependencies": {
+    "lucide": "0.460.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "keywords": [
+    "patil-biryani-wala",
+    "malegaon",
+    "nashik",
+    "restaurant-website",
+    "react",
+    "github-pages"
+  ]
+}
